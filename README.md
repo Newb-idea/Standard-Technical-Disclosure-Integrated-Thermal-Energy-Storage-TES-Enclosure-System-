@@ -1,0 +1,2 @@
+# Standard-Technical-Disclosure-Integrated-Thermal-Energy-Storage-TES-Enclosure-System-
+This document provides a free public disclosure of technical insights regarding the enclosure structures and system controls designed to maximize the performance of thermal energy storage media. The author hereby waives all intellectual property rights (patents, copyrights, etc.) and releases this information into the public domain. 
